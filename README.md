@@ -8,7 +8,7 @@ The dashboard consolidates audit information into interactive visualizations, he
 
 ## Demonstration
 
-[Watch the dashboard demonstration](Dashboard_Demo.mp4)
+[Watch the dashboard demonstration]([Dashboard_Demo.mp4](https://drive.google.com/file/d/1ms_1qHTM0jImr4yxYsbIc0Yg34hBh_fL/view?usp=sharing))
 
 ## Key Features
 
